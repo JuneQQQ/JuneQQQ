@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-我主要做**后端开发**，也关注智能体协作、大模型后训练和强化学习。
+我关注智能体协作、大模型后训练和强化学习。
 
 ### [Polynoia](https://github.com/JuneQQQ/polynoia) · 多 Agent 协作开发
 
